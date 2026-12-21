@@ -161,4 +161,5 @@ cython_debug/
 
 config.ini
 kasa-telegram-bot-REKNAR_CUSTOM.py
-.vscode
+.vscodebans.json
+v2/sessions/
